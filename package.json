@@ -1,7 +1,7 @@
 {
   "name": "parrot-brain",
   "version": "1.0.0",
-  "description": "Seven parakeets for a web page, run by a small neural network trained on a laptop.",
+  "description": "Seven parrots for a web page, run by a small neural network trained on a laptop.",
   "license": "MIT",
   "type": "module",
   "engines": {

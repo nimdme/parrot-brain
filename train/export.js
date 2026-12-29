@@ -1,5 +1,5 @@
 /* `npm run export [-- folder]`: packs weights/evolved.json into src/brain.js. With
- * a folder, also writes parakeet-mind.mjs and parakeet-brain.ts there, for a site
+ * a folder, also writes parrot-mind.mjs and parrot-brain.ts there, for a site
  * that has its own body code. */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -14,8 +14,8 @@ const file = `/* Trained weights, written by \`npm run export\`. Don't edit. */\
 writeFileSync('src/brain.js', file);
 const folder = process.argv[2];
 if (folder) {
-  writeFileSync(join(folder, 'parakeet-brain.ts'), file);
-  writeFileSync(join(folder, 'parakeet-mind.mjs'), readFileSync('src/mind.js'));
+  writeFileSync(join(folder, 'parrot-brain.ts'), file);
+  writeFileSync(join(folder, 'parrot-mind.mjs'), readFileSync('src/mind.js'));
 }
 const points = (brain) => score(brain, TEST).total.toFixed(1);
 console.log(`score ${points(makeBrain(Float64Array.from(w)))}, packed ${points(loadBrain(text))}, ${text.length} bytes`);

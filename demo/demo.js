@@ -13,7 +13,7 @@ const store = (key, value) => {
 };
 
 document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-word.textContent = $('text').value = 'Parakeets';
+word.textContent = $('text').value = 'Parrots';
 const date = new Date();
 $('hour').value = date.getHours() + date.getMinutes() / 60;
 const hour = () => Number($('hour').value);

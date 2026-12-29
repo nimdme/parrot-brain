@@ -1,8 +1,8 @@
 # Parrot brain
 
-Seven parakeets that live on a word in a web page. A small neural network decides what each one does, and a flight simulation decides how it gets there.
+Seven parrots, the green, red-beaked kind seen all over Kerala, that live on a word in a web page. A small neural network decides what each one does, and a flight simulation decides how it gets there.
 
-![Seven parakeets on the word Parakeets: some preen, some fly, and most scatter when the pointer rushes in](docs/demo.gif)
+![Seven parrots on the word Parrots: some preen, some fly, and most scatter when the pointer rushes in](docs/demo.gif)
 
 - **Runs in the browser.** The network has 5,429 weights in a 14 KB file. There are no dependencies and no requests to a server.
 - **Trained on a laptop**, on the processor, in about 45 minutes. The training code is here.
@@ -67,7 +67,7 @@ Set the colours in CSS: `--parrot-green`, `--parrot-wing`, `--parrot-dark` and `
 
 ## Limits
 
-- The training score measures what I decided looks alive. It is not a model of real parakeets.
+- The training score measures what I decided looks alive. It is not a model of real parrots.
 - There are always seven birds.
 - A bird sometimes repeats an action. That is the weakest part of the score.
 - They sit still less than intended: about 37% of the simulated day, where the goal was at least 40%.
