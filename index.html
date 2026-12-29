@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parrot brain</title>
+    <meta name="description" content="Seven parakeets on a word, run by a small neural network trained on a laptop." />
+    <link rel="stylesheet" href="demo/demo.css" />
+  </head>
+  <body>
+    <main>
+      <section id="stage"><h1 id="word"></h1></section>
+      <form id="controls">
+        <label>Word <input id="text" maxlength="24" autocomplete="off" spellcheck="false" /></label>
+        <label>Time <input id="hour" type="range" min="0" max="23.75" step="0.25" /> <output id="clock"></output></label>
+        <button type="button" id="light">Light / dark</button>
+        <button type="button" id="play" hidden>Play the animation</button>
+      </form>
+      <p>Move the pointer over the word. Come slowly and rest, or rush at them. Click to startle a whole row.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Bird</th>
+            <th>Doing</th>
+            <th>Most likely next</th>
+            <th>Tired</th>
+            <th>Afraid</th>
+            <th>Excited</th>
+          </tr>
+        </thead>
+        <tbody id="minds"></tbody>
+      </table>
+      <p><a href="https://github.com/nimdme/parrot-brain">Source and documentation</a></p>
+    </main>
+    <script type="module" src="demo/demo.js"></script>
+  </body>
+</html>

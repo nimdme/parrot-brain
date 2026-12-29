@@ -1,0 +1,26 @@
+{
+  "name": "parrot-brain",
+  "version": "1.0.0",
+  "description": "Seven parakeets for a web page, run by a small neural network trained on a laptop.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nimdme/parrot-brain.git"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "demo": "node demo/serve.js",
+    "test": "node --test",
+    "imitate": "node train/imitate.js",
+    "evolve": "node train/evolve.js",
+    "score": "node train/report.js",
+    "who": "node train/who.js",
+    "export": "node train/export.js"
+  }
+}

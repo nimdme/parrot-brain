@@ -1,0 +1,4 @@
+node_modules/
+weights/imitated.json
+weights/*.tmp
+*.log
